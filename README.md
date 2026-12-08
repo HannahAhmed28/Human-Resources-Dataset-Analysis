@@ -4,9 +4,13 @@
 - Project Idea: The project focuses on analyzing Human Resources (HR) data to understand employee information, evaluate workforce trends, and identify factors affecting employee performance and retention. Using data analysis and visualization techniques, the project aims to transform raw HR data into meaningful insights that help organizations make better decisions and improve workforce management.
   
 - Team Members: Hana Ahmed Abd El Metaal Mohamed (Team Leader)
+  
                 Shahd Akram Ahmed El Adawy
+  
                 Sally Nasry Lamey Habib
+  
                 Sandy Nasry Lamey Habib
+  
                 Mariam Mohamed Salah
 
 - Work Plan:
