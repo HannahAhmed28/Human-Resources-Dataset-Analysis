@@ -41,4 +41,7 @@
 11. Average Manager Rating: Average rating of managers.
 12. Training Utilization (%): Percentage of training opportunities utilized.
 - Instructor: Mohamed Kharboush
-- Project Files:
+- Project Files: 
+[Edited Final Project depi2026.zip](https://github.com/user-attachments/files/36057893/Edited.Final.Project.depi2026.zip)
+
+
