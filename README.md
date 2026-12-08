@@ -42,10 +42,6 @@
 12. Training Utilization (%): Percentage of training opportunities utilized.
 - Instructor: Mohamed Kharboush
 - Project Files:
-[Python script (Graduation Project).ipynb](https://github.com/user-attachments/files/36058467/Python.script.Graduation.Project.ipynb)
-
-[Edited Final Project depi2026.zip](https://github.com/user-attachments/files/36057893/Edited.Final.Project.depi2026.zip)
-
-[HR Analytics Employee Attrition & Workforce Insights.pptx](https://github.com/user-attachments/files/36059336/HR.Analytics.Employee.Attrition.Workforce.Insights.pptx)
+https://drive.google.com/drive/u/0/folders/1HJPUhZkzNUvwo5nagkzZZvicPsBNK0qy
 
 
