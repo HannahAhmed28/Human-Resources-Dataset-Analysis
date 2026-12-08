@@ -19,11 +19,16 @@
 7. Final Presentation: Organize the project files and prepare the final results.
 
 - Roles & Responsibilities: 
- Team Member / Role / Responsibilities 
+ Team Member / Role / Responsibilities
+
  Mariam Mohamed Salah / Data Cleaning / Clean the dataset, handle missing values, and remove duplicates. 
+ 
  Shahd Akram Ahmed El Adawy / Data Modeling / Create the data schema, establish relationships, and connect the data in Power BI. 
+ 
  Hana Ahmed Abd El Metaal Mohamed / DAX & Calculations / Create DAX measures and perform the required calculations. 
+ 
  Sally Nasry Lamey Habib / Dashboard Development / Build and organize the dashboards in Power BI. 
+ 
  Sandy Nasry Lamey Habib / Data Visualization & Design / Format charts, improve their appearance, and ensure a clear and consistent visual design. 
 
 - KPIs: 
