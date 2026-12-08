@@ -1,3 +1,6 @@
+[Python script (Graduation Project).ipynb](https://github.com/user-attachments/files/36058635/Python.script.Graduation.Project.ipynb)
+[Python script (Graduation Project).ipynb](https://github.com/user-attachments/files/36058588/Python.script.Graduation.Project.ipynb)
+[Python script (Graduation Project).ipynb](https://github.com/user-attachments/files/36058467/Python.script.Graduation.Project.ipynb)
 # Human-Resources-Dataset-Analysis
 - Project Name: Human Resources Dataset Analysis
   
@@ -41,7 +44,9 @@
 11. Average Manager Rating: Average rating of managers.
 12. Training Utilization (%): Percentage of training opportunities utilized.
 - Instructor: Mohamed Kharboush
-- Project Files: 
+- Project Files:
+[Python script (Graduation Project).zip](https://github.com/user-attachments/files/36058812/Python.script.Graduation.Project.zip)
 [Edited Final Project depi2026.zip](https://github.com/user-attachments/files/36057893/Edited.Final.Project.depi2026.zip)
+
 
 
